@@ -1,0 +1,13 @@
+{
+  "name": "PUBG Mobile",
+  "category": "Esports",
+  "type": "OFFICIAL",
+  "description": "Official rules for PUBG Mobile as governed by Krafton",
+  "source_name": "",
+  "source_url": "",
+  "governing_bodies": ["Krafton"],
+  "tags": ["esports", "pubg mobile", "battle royale", "mobile"],
+  "files": ["Krafton_Esports_Rulebook.html"],
+  "created_at": "2026-11-26T00:00:00Z",
+  "created_by": "OpenSourceSports"
+}
