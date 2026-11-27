@@ -1,0 +1,13 @@
+{
+  "name": "Mobile Legends Bang Bang",
+  "category": "Esports",
+  "type": "OFFICIAL",
+  "description": "Official rules for Mobile Legends Bang Bang as governed by Moonton",
+  "source_name": "",
+  "source_url": "",
+  "governing_bodies": ["Moonton"],
+  "tags": ["esports", "mobile legends", "moba", "mobile"],
+  "files": ["Moonton_MPL_Rulebook.html"],
+  "created_at": "2026-11-27T00:00:00Z",
+  "created_by": "OpenSourceSports"
+}
