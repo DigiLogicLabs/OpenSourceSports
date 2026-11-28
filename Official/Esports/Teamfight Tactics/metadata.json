@@ -1,0 +1,13 @@
+{
+  "name": "Teamfight Tactics",
+  "category": "Esports",
+  "type": "OFFICIAL",
+  "description": "Official rules for Teamfight Tactics as governed by Riot Games",
+  "source_name": "",
+  "source_url": "",
+  "governing_bodies": ["Riot Games"],
+  "tags": ["esports", "teamfight tactics", "autobattler", "tft"],
+  "files": ["Riot_Games_Competitive_Rules.html"],
+  "created_at": "2026-11-28T00:00:00Z",
+  "created_by": "OpenSourceSports"
+}
