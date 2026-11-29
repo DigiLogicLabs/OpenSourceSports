@@ -1,0 +1,13 @@
+{
+  "name": "Magic The Gathering",
+  "category": "Card Games",
+  "type": "OFFICIAL",
+  "description": "Official rules for Magic The Gathering as governed by Wizards of the Coast",
+  "source_name": "",
+  "source_url": "",
+  "governing_bodies": ["Wizards of the Coast"],
+  "tags": ["tcg", "magic the gathering", "trading card", "tabletop"],
+  "files": ["Wizards_of_the_Coast_Comprehensive_Rules.html"],
+  "created_at": "2026-11-29T00:00:00Z",
+  "created_by": "OpenSourceSports"
+}
