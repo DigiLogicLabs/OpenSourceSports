@@ -2,7 +2,7 @@
   "name": "Bare Knuckle Boxing",
   "category": "Combat Sports",
   "type": "OFFICIAL",
-  "description": "Official rules for Bare Knuckle Fighting / Boxing — BKFC (Bare Knuckle Fighting Championship), the first state-sanctioned bare-knuckle promotion in the U.S. since the 19th century",
+  "description": "Official rules for Bare Knuckle Fighting / Boxing — BKFC (Bare Knuckle Fighting Championship)",
   "governing_bodies": ["BKFC"],
   "tags": ["bare knuckle", "bkfc", "boxing", "combat", "professional", "ppv", "state-sanctioned"],
   "files": [
