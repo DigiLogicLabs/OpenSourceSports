@@ -1,0 +1,13 @@
+{
+  "name": "Foosball",
+  "category": "Mini Sports",
+  "type": "OFFICIAL",
+  "description": "Official rules for Foosball as governed by ITSF",
+  "source_name": "",
+  "source_url": "",
+  "governing_bodies": ["ITSF"],
+  "tags": ["foosball", "table football", "itsf", "table sport"],
+  "files": ["ITSF_Rules_of_Play.html"],
+  "created_at": "2026-12-30T00:00:00Z",
+  "created_by": "OpenSourceSports"
+}
